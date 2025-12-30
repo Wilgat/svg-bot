@@ -1,0 +1,35 @@
+# temperature full svg
+
+This SVG depicts a **high temperature** or **hot thermometer** weather icon (the "full" in the filename likely refers to the thermometer being "full" or at a high mercury/liquid level), a common minimalist symbol for **hot weather**, **high temperatures**, or **heat** conditions.
+
+### Description
+- The design is a classic **thermometer** outline: tall vertical tube with a circular bulb near the top (indicating high fill level) and a small reading marker high up.
+- This high-bulb variant implies elevated temperature, distinguishing it from neutral/mid (your previous "empty") or low-bulb cold thermometers.
+
+It complements your earlier temperature icons (arrow up/down for trends, empty for neutral) as the static "hot" state.
+
+### Common Uses
+- In weather apps and forecasts: Indicates hot days, high temps, or heat alerts (often colored red).
+- In UI/icons: Represents fever, hot settings, or thermal highs.
+
+This SVG rounds out the thermometer temperature series perfectly — the hot/full one for those sweltering days!
+
+### Keywords
+- high temperature thermometer
+- hot thermometer icon
+- full mercury thermometer
+- heat weather symbol
+- high temp gauge
+- thermometer high level
+- hot temperature outline
+- summer heat thermometer
+- fever thermometer icon
+- warm weather thermometer
+- high reading thermometer
+- hot climate icon
+
+```svg
+<svg width="120px" height="120px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 15.9998C11.4477 15.9998 11 16.4475 11 16.9998C11 17.5521 11.4477 17.9998 12 17.9998C12.5523 17.9998 13 17.5521 13 16.9998C13 16.4475 12.5523 15.9998 12 15.9998ZM12 15.9998V6M12 16.9998L12.0071 17.0069M16 16.9998C16 19.209 14.2091 20.9998 12 20.9998C9.79086 20.9998 8 19.209 8 16.9998C8 15.9854 8.37764 15.0591 9 14.354L9 6C9 4.34315 10.3431 3 12 3C13.6569 3 15 4.34315 15 6V14.354C15.6224 15.0591 16 15.9854 16 16.9998Z" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+```
